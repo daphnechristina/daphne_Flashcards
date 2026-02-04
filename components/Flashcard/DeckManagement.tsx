@@ -53,7 +53,7 @@ export default function LessonPage() {
                 variants={item}
                 whileHover={{ y: -5 }}
                 whileTap={{ scale: 0.95 }}
-                onClick={() => router.push(`/flashcard/lesson/${num}`)}
+                onClick={() => router.push(`/flashcard/card/`)}
                 className="aspect-square bg-[#EC265F] border-[3px] border-black rounded-2xl shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] flex items-center justify-center cursor-pointer"
               >
                 <span className="text-white text-5xl md:text-6xl font-bold">{num}</span>
