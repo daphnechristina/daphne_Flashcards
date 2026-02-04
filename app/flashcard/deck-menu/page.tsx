@@ -1,4 +1,4 @@
-import DeckMenuPage from '@/components/Flashcard/DeckMenu'
+import DeckMenuPage from '@/components/Flashcard/DeckManagement'
 
 export default function DeckMenu() {
   return (
