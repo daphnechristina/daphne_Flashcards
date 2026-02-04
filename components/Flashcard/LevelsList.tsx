@@ -47,7 +47,6 @@ export default function LevelsList() {
           animate="show"
           className="
             relative w-full max-w-[1200px] 
-            /* changed aspect ratio to auto on mobile so it doesn't squash */
             aspect-auto md:aspect-[1200/450] 
             bg-white border-[3px] border-black rounded-[40px] 
             px-10 py-10 md:px-14 flex flex-col justify-center
